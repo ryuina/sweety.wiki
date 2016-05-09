@@ -1,4 +1,12 @@
 # JAVA LANGUAGE STUDY
-## VARIABLES
+## 1. VARIABLES
 
-***
+* int
+* long
+* double
+* boolean
+* char
+* String
+* StringBuffer
+* ArrayList
+* HashMap
