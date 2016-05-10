@@ -90,3 +90,31 @@ _return은 0번째부터 3번째까지로("Hell"), 4를 index로 가지는 o는 
 
 
 
+### 5) StringBuffer 
+
+ String 자료형은 한번 값이 생성되면 그 값을 변경할 수가 없다. 이렇게 값을 변경할 수 없는 것을 immutable 하다고 한다. trim, toUpperCase 등의 메소드를 보면 문자열이 변경되는 것 처럼 생각 될 수도 있겠지만 해당 메소드 수행 시 또 다른 String 객체를 생성하여 리턴할 뿐이다. StringBuffer 는 이와 반대로 값을 변경할 수 있다(mutable 하다). 즉 한번 생성된 값을 언제든지 수정할 수 있다.
+
+_String -> immutable_
+_StringBuffer -> mutable_
+
+ StringBuffer 자료형은 String 자료형보다 무거운 편에 속한다. new StringBuffer() 로 객체를 생성하는 것은 일반 String을 사용하는 것보다 메모리 사용량도 많고 속도도 느리다. 따라서 문자열 추가나 변경등의 작업이 많을 경우에는 StringBuffer를, 문자열 변경 작업이 거의 없는 경우에는 그냥 String을 사용하는 것이 유리하다.
+
+
+
+
+
+
+    StringBuffer sb = new StringBuffer();
+
+
+
+
+### 6) Array
+* int[] odds = {1, 3, 5, 7, 9}; 
+int들을 담는 array
+* String[] weeks = {"월", "화", "수", "목", "금", "토", "일"};
+string들을 담는 array
+
+### 7) List
+* List 자료형 중 가장 간단한 형태의 자료형인 ArrayList
+ArrayList<String> pitches = new ArrayList<String>();
